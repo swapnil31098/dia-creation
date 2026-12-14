@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dia Creation — The Wedding Mall | Bridal Lehengas, Sarees & Ethnic Wear in Godhra</title>
+  <meta name="description" content="Dia Creation (The Wedding Mall) in Godhra — Exclusive Bridal Lehengas, Designer Sarees, Salwar Suits, Engagement Gowns & Ethnic Wear at Sakar Complex, Panjrapol, Godhra." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & Noto Serif Gujarati -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Serif+Gujarati:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF8F5',
+            cream: '#F3EDE4',
+            maroon: {
+              DEFAULT: '#58111A',
+              dark: '#3D0A10',
+              light: '#7A1C28'
+            },
+            gold: {
+              DEFAULT: '#C59B27',
+              light: '#DFC068',
+              dark: '#9E7916'
+            },
+            charcoal: '#1F1A1A'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            gujarati: ['"Noto Serif Gujarati"', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #1F1A1A;
+    }
+    .card-zoom img {
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-zoom:hover img {
+      transform: scale(1.06);
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C59B27;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-maroon selection:text-ivory">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-maroon-dark text-ivory text-xs sm:text-sm py-2.5 px-4 text-center tracking-wide border-b border-gold/25">
+    <span class="text-gold-light font-semibold">WEDDING & FESTIVE SEASON SPECIAL:</span>
+    <span> Explore Exclusive Bridal Lehengas & Designer Sarees in Godhra • </span>
+    <a href="#consultation" class="underline decoration-gold hover:text-gold-light font-medium ml-1">Book a Private Bridal Trial →</a>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-maroon/10 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-full bg-maroon flex items-center justify-center border border-gold/60 shadow-sm group-hover:scale-105 transition-transform">
+            <span class="font-serif text-2xl font-bold text-gold-light tracking-wider">DC</span>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-serif text-2xl sm:text-3xl font-bold text-maroon tracking-tight leading-none">Dia Creation</span>
+              <span class="font-gujarati text-xs sm:text-sm text-gold-dark font-semibold border-l border-maroon/20 pl-2">દિયા સાડી</span>
+            </div>
+            <p class="text-[11px] uppercase tracking-[0.22em] text-charcoal/70 font-medium mt-0.5">The Wedding Mall • Godhra</p>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-charcoal/85">
+          <a href="#collections" class="hover:text-maroon transition-colors">Collections</a>
+          <a href="#experience" class="hover:text-maroon transition-colors">Why Dia</a>
+          <a href="#lookbook" class="hover:text-maroon transition-colors">Instagram Lookbook</a>
+          <a href="#consultation" class="hover:text-maroon transition-colors">Bridal Trial</a>
+          <a href="#visit" class="hover:text-maroon transition-colors">Visit Showroom</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="tel:+919974446495" class="inline-flex items-center gap-1.5 text-sm font-semibold text-maroon hover:text-maroon-light px-3 py-2 rounded-lg transition-colors">
+            <i data-lucide="phone" class="w-4 h-4 text-gold-dark"></i>
+            <span>099744 46495</span>
+          </a>
+          <a href="https://wa.me/919974446495?text=Hello%20Dia%20Creation%20Godhra!%20I%20would%20like%20to%20explore%20your%20latest%20wedding%20and%20ethnic%20collection." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-maroon hover:bg-maroon-dark text-ivory text-sm font-medium px-4 py-2.5 rounded-full shadow-sm transition-all border border-gold/30">
+            <i data-lucide="message-circle" class="w-4 h-4 text-gold-light"></i>
+            <span>WhatsApp Us</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" aria-label="Open menu" class="md:hidden p-2 rounded-lg text-maroon hover:bg-cream">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden bg-ivory border-t border-maroon/10 px-4 pt-3 pb-6 space-y-3 shadow-lg">
+      <a href="#collections" class="block py-2 text-base font-medium text-charcoal hover:text-maroon">Collections</a>
+      <a href="#experience" class="block py-2 text-base font-medium text-charcoal hover:text-maroon">Why Dia Creation</a>
+      <a href="#lookbook" class="block py-2 text-base font-medium text-charcoal hover:text-maroon">Instagram Lookbook</a>
+      <a href="#consultation" class="block py-2 text-base font-medium text-charcoal hover:text-maroon">Book Bridal Trial</a>
+      <a href="#visit" class="block py-2 text-base font-medium text-charcoal hover:text-maroon">Visit Showroom</a>
+      <div class="pt-3 border-t border-maroon/10 flex flex-col gap-2.5">
+        <a href="https://wa.me/919974446495?text=Hello%20Dia%20Creation%20Godhra!%20I%20would%20like%20to%20inquire%20about%20your%20collection." target="_blank" rel="noopener" class="w-full justify-center inline-flex items-center gap-2 bg-maroon text-ivory font-medium py-3 rounded-xl">
+          <i data-lucide="message-circle" class="w-4 h-4 text-gold-light"></i>
+          <span>Chat on WhatsApp</span>
+        </a>
+        <a href="tel:+919974446495" class="w-full justify-center inline-flex items-center gap-2 bg-cream text-maroon font-semibold py-3 rounded-xl border border-maroon/15">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          <span>Call +91 99744 46495</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-maroon-dark text-ivory">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1800&q=80" alt="Royal Indian Bridal Saree and Embroidery" class="w-full h-full object-cover opacity-30 object-center" />
+      <div class="absolute inset-0 bg-gradient-to-r from-maroon-dark via-maroon-dark/90 to-maroon-dark/55"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ivory/10 border border-gold/40 backdrop-blur-sm text-xs sm:text-sm text-gold-light mb-6">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          <span>Panchmahal's Premier Bridal & Ethnic Destination</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-6xl lg:text-[64px] font-bold leading-[1.08] tracking-tight text-ivory">
+          Timeless Bridal Elegance, Woven for <span class="italic font-normal text-gold-light">Your Big Day.</span>
+        </h1>
+
+        <p class="mt-6 text-base sm:text-lg text-ivory/85 leading-relaxed max-w-xl">
+          Welcome to <strong class="text-ivory font-semibold">Dia Creation — The Wedding Mall</strong> in Godhra. Discover handpicked Bridal Lehengas, Pure Silk & Designer Sarees, Festive Salwar Suits, and Engagement Gowns crafted to make every celebration unforgettable.
+        </p>
+
+        <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <a href="#collections" class="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-light text-maroon-dark font-semibold px-7 py-4 rounded-full shadow-lg transition-all text-sm sm:text-base">
+            <span>Explore Collections</span>
+            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+          </a>
+          <a href="https://wa.me/919974446495?text=Hello%20Dia%20Creation%20Godhra!%20I%20want%20to%20book%20a%20visit%20/%20see%20bridal%20collections." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-ivory/10 hover:bg-ivory/20 text-ivory border border-ivory/30 backdrop-blur-sm font-medium px-7 py-4 rounded-full transition-all text-sm sm:text-base">
+            <i data-lucide="message-circle" class="w-4 h-4 text-gold-light"></i>
+            <span>Inquire on WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Trust & Social Proof Strip -->
+        <div class="mt-12 pt-8 border-t border-ivory/15 grid grid-cols-3 gap-4 sm:gap-8 max-w-lg">
+          <div>
+            <div class="flex items-center gap-1 text-gold-light font-serif text-2xl sm:text-3xl font-bold">
+              <span>4.3</span>
+              <i data-lucide="star" class="w-5 h-5 fill-gold-light text-gold-light"></i>
+            </div>
+            <p class="text-xs text-ivory/70 mt-0.5">85+ Google Reviews</p>
+          </div>
+          <div>
+            <div class="text-gold-light font-serif text-2xl sm:text-3xl font-bold">21.9K+</div>
+            <p class="text-xs text-ivory/70 mt-0.5">Instagram Community</p>
+          </div>
+          <div>
+            <div class="text-gold-light font-serif text-2xl sm:text-3xl font-bold">100%</div>
+            <p class="text-xs text-ivory/70 mt-0.5">Curated Bridal Wear</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Collection Catalog -->
+  <section id="collections" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <div>
+        <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">Curated Catalog</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-maroon mt-2">Signature Collections</h2>
+        <p class="text-charcoal/75 mt-2 max-w-xl text-sm sm:text-base">
+          Browse our latest showroom arrivals. Tap any piece to view fabric craftsmanship and check live availability on WhatsApp.
+        </p>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div id="categoryFilters" class="flex flex-wrap gap-2">
+        <button data-category="All" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-maroon text-ivory shadow-sm transition-all">All Collections</button>
+        <button data-category="Bridal Lehengas" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-cream text-charcoal hover:bg-maroon/10 transition-all">Bridal Lehengas</button>
+        <button data-category="Designer Sarees" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-cream text-charcoal hover:bg-maroon/10 transition-all">Designer Sarees</button>
+        <button data-category="Salwar Suits & Kurtis" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-cream text-charcoal hover:bg-maroon/10 transition-all">Salwar Suits & Kurtis</button>
+        <button data-category="Engagement Gowns" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-cream text-charcoal hover:bg-maroon/10 transition-all">Engagement Gowns</button>
+        <button data-category="Dress Materials" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-cream text-charcoal hover:bg-maroon/10 transition-all">Dress Materials</button>
+      </div>
+    </div>
+
+    <!-- Loading Skeleton (shown briefly while Sanity fetches) -->
+    <div id="catalogLoader" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="bg-white rounded-2xl overflow-hidden border border-maroon/10 animate-pulse">
+        <div class="aspect-[4/5] bg-cream"></div>
+        <div class="p-5 space-y-3">
+          <div class="h-3 bg-cream rounded w-1/3"></div>
+          <div class="h-6 bg-cream rounded w-3/4"></div>
+          <div class="h-3 bg-cream rounded w-1/2"></div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden border border-maroon/10 animate-pulse hidden sm:block">
+        <div class="aspect-[4/5] bg-cream"></div>
+        <div class="p-5 space-y-3">
+          <div class="h-3 bg-cream rounded w-1/3"></div>
+          <div class="h-6 bg-cream rounded w-3/4"></div>
+          <div class="h-3 bg-cream rounded w-1/2"></div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl overflow-hidden border border-maroon/10 animate-pulse hidden lg:block">
+        <div class="aspect-[4/5] bg-cream"></div>
+        <div class="p-5 space-y-3">
+          <div class="h-3 bg-cream rounded w-1/3"></div>
+          <div class="h-6 bg-cream rounded w-3/4"></div>
+          <div class="h-3 bg-cream rounded w-1/2"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Populated dynamically via Sanity CMS or fallback data -->
+    </div>
+
+    <!-- Bottom Catalog CTA -->
+    <div class="mt-14 bg-cream rounded-2xl p-6 sm:p-8 border border-maroon/10 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-4 text-center sm:text-left">
+        <div class="hidden sm:flex w-12 h-12 rounded-full bg-maroon/10 text-maroon items-center justify-center shrink-0">
+          <i data-lucide="video" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h3 class="font-serif text-2xl font-bold text-maroon">Shopping from outside Godhra?</h3>
+          <p class="text-sm text-charcoal/75 mt-0.5">Request a live WhatsApp video call tour of our bridal lehengas and saree racks with our stylists.</p>
+        </div>
+      </div>
+      <a href="https://wa.me/919974446495?text=Hello%20Dia%20Creation!%20I%20would%20like%20to%20schedule%20a%20WhatsApp%20video%20call%20to%20see%20your%20latest%20collection." target="_blank" rel="noopener" class="shrink-0 inline-flex items-center gap-2 bg-maroon hover:bg-maroon-dark text-ivory text-sm font-medium px-6 py-3.5 rounded-full transition-all shadow-sm">
+        <i data-lucide="phone-call" class="w-4 h-4 text-gold-light"></i>
+        <span>Request Video Shopping</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Why Dia Creation Section -->
+  <section id="experience" class="py-20 bg-cream border-y border-maroon/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">The Wedding Mall Experience</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-maroon mt-2">Why Brides & Families Trust Dia Creation</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-ivory p-8 rounded-2xl border border-maroon/10 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-5">
+            <i data-lucide="crown" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-maroon">Complete Wedding Trousseau</h3>
+          <p class="text-sm text-charcoal/75 mt-2.5 leading-relaxed">
+            From heavy bridal zardozi lehengas and reception gowns to haldi sarees and family gifting suits—everything under one roof at Sakar Complex.
+          </p>
+        </div>
+
+        <div class="bg-ivory p-8 rounded-2xl border border-maroon/10 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-5">
+            <i data-lucide="scissors" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-maroon">Custom Blouse & Fit Tailoring</h3>
+          <p class="text-sm text-charcoal/75 mt-2.5 leading-relaxed">
+            Dedicated bridal alteration and custom blouse design support so your lehenga or saree drapes effortlessly on your wedding day.
+          </p>
+        </div>
+
+        <div class="bg-ivory p-8 rounded-2xl border border-maroon/10 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-5">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-maroon">Fresh Weekly Arrivals</h3>
+          <p class="text-sm text-charcoal/75 mt-2.5 leading-relaxed">
+            Hand-selected weaves from Surat, Banaras, Jaipur, and Ahmedabad updated every week for Navratri, Diwali, and wedding seasons.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Lookbook Section -->
+  <section id="lookbook" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">@dia_creation_godhra</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-maroon mt-1">Seen on Instagram</h2>
+      </div>
+      <a href="https://www.instagram.com/dia_creation_godhra/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-maroon hover:text-gold-dark transition-colors">
+        <i data-lucide="instagram" class="w-4 h-4"></i>
+        <span>Follow 21.9K+ Followers on Instagram →</span>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <a href="https://www.instagram.com/dia_creation_godhra/" target="_blank" rel="noopener" class="group relative aspect-[4/5] rounded-2xl overflow-hidden bg-maroon-dark">
+        <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=700&q=80" alt="Bridal Red Lehenga Reel" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 text-ivory">
+          <span class="text-[11px] uppercase tracking-wider text-gold-light font-semibold">Bridal Edit</span>
+          <p class="text-xs sm:text-sm font-medium mt-0.5">Velvet & Zari Bridal Lehenga Collection</p>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/dia_creation_godhra/" target="_blank" rel="noopener" class="group relative aspect-[4/5] rounded-2xl overflow-hidden bg-maroon-dark">
+        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=80" alt="Banarasi Silk Saree" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 text-ivory">
+          <span class="text-[11px] uppercase tracking-wider text-gold-light font-semibold">Silk Heritage</span>
+          <p class="text-xs sm:text-sm font-medium mt-0.5">Handloom Banarasi & Patola Sarees</p>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/dia_creation_godhra/" target="_blank" rel="noopener" class="group relative aspect-[4/5] rounded-2xl overflow-hidden bg-maroon-dark">
+        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80" alt="Reception Gown" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 text-ivory">
+          <span class="text-[11px] uppercase tracking-wider text-gold-light font-semibold">Sangeet & Reception</span>
+          <p class="text-xs sm:text-sm font-medium mt-0.5">Pastel Sequin & Drape Gowns</p>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/dia_creation_godhra/" target="_blank" rel="noopener" class="group relative aspect-[4/5] rounded-2xl overflow-hidden bg-maroon-dark">
+        <img src="https://images.unsplash.com/photo-1609357605129-26f69add5d6e?auto=format&fit=crop&w=700&q=80" alt="Festive Anarkali Suit" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 text-ivory">
+          <span class="text-[11px] uppercase tracking-wider text-gold-light font-semibold">Festive Wear</span>
+          <p class="text-xs sm:text-sm font-medium mt-0.5">Designer Anarkali & Sharara Sets</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Bridal Consultation Booking + Showroom Location -->
+  <section id="consultation" class="py-20 bg-maroon-dark text-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left: Bridal Appointment Form -->
+        <div class="lg:col-span-6 bg-ivory text-charcoal rounded-3xl p-7 sm:p-10 shadow-2xl border border-gold/30">
+          <span class="text-xs uppercase tracking-[0.22em] text-gold-dark font-bold">VIP Showroom Appointment</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon mt-1.5">Book a Private Bridal Trial</h2>
+          <p class="text-sm text-charcoal/75 mt-2">
+            Planning a wedding or festive shopping trip with family? Reserve a dedicated styling session at our Godhra showroom.
+          </p>
+
+          <form id="consultationForm" class="mt-6 space-y-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-charcoal/80 mb-1.5">Your Name *</label>
+              <input type="text" id="custName" required placeholder="e.g., Priya Patel" class="w-full px-4 py-3 rounded-xl bg-cream/70 border border-maroon/15 focus:outline-none focus:border-maroon text-sm" />
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-charcoal/80 mb-1.5">Looking For *</label>
+                <select id="custInterest" class="w-full px-4 py-3 rounded-xl bg-cream/70 border border-maroon/15 focus:outline-none focus:border-maroon text-sm">
+                  <option value="Bridal Lehenga">Bridal Lehenga</option>
+                  <option value="Wedding Sarees & Trousseau">Wedding Sarees & Trousseau</option>
+                  <option value="Engagement / Reception Gown">Engagement / Reception Gown</option>
+                  <option value="Salwar Suits & Festive Wear">Salwar Suits & Festive Wear</option>
+                  <option value="Family Wedding Bulk Shopping">Family Wedding Bulk Shopping</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-charcoal/80 mb-1.5">Preferred Visit Date</label>
+                <input type="date" id="custDate" class="w-full px-4 py-3 rounded-xl bg-cream/70 border border-maroon/15 focus:outline-none focus:border-maroon text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-charcoal/80 mb-1.5">Notes / Budget Range (Optional)</label>
+              <textarea id="custNotes" rows="2" placeholder="Tell us your wedding date, color preference, or any design you liked..." class="w-full px-4 py-3 rounded-xl bg-cream/70 border border-maroon/15 focus:outline-none focus:border-maroon text-sm"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-maroon hover:bg-maroon-dark text-ivory font-semibold py-4 rounded-xl shadow-md transition-all flex items-center justify-center gap-2 text-sm sm:text-base">
+              <i data-lucide="message-circle" class="w-5 h-5 text-gold-light"></i>
+              <span>Send Appointment Request on WhatsApp</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Showroom Address & Map -->
+        <div id="visit" class="lg:col-span-6 space-y-6">
+          <div>
+            <span class="text-xs uppercase tracking-[0.25em] text-gold-light font-semibold">Visit Us in Godhra</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ivory mt-1.5">Dia Creation — The Wedding Mall</h2>
+            <p class="text-ivory/80 text-sm sm:text-base mt-2">
+              Conveniently located near Ram Sagar Lake in the heart of Godhra's textile & wedding market.
+            </p>
+          </div>
+
+          <div class="space-y-4 bg-ivory/5 border border-ivory/15 rounded-2xl p-6">
+            <div class="flex items-start gap-3.5">
+              <i data-lucide="map-pin" class="w-5 h-5 text-gold-light shrink-0 mt-1"></i>
+              <div>
+                <h4 class="font-semibold text-ivory text-sm">Showroom Address</h4>
+                <p class="text-sm text-ivory/80 mt-0.5 leading-relaxed">
+                  Sakar Complex, Panjrapol, Near Ice Factory, Gaurav Path, Kalal Darwaja (Near Ram Sagar Lake), Godhra, Gujarat 389001
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <i data-lucide="clock" class="w-5 h-5 text-gold-light shrink-0 mt-1"></i>
+              <div>
+                <h4 class="font-semibold text-ivory text-sm">Store Timings</h4>
+                <p class="text-sm text-ivory/80 mt-0.5">Open Daily: 10:30 AM – 9:00 PM</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <i data-lucide="phone" class="w-5 h-5 text-gold-light shrink-0 mt-1"></i>
+              <div>
+                <h4 class="font-semibold text-ivory text-sm">Direct Contact & WhatsApp</h4>
+                <p class="text-sm text-ivory/80 mt-0.5">
+                  <a href="tel:+919974446495" class="hover:text-gold-light underline">+91 99744 46495</a> • 
+                  <a href="tel:+919875188590" class="hover:text-gold-light underline">+91 98751 88590</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Google Map -->
+          <div class="rounded-2xl overflow-hidden border border-gold/30 shadow-lg h-64 bg-maroon">
+            <iframe
+              title="Dia Creation Godhra Location Map"
+              src="https://www.google.com/maps?q=Dia+Creation+Sakar+Complex+Panjrapol+Godhra+Gujarat+389001&output=embed"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <a href="https://www.google.com/maps/search/?api=1&query=Dia+Creation+Sakar+Complex+Panjrapol+Godhra+Gujarat+389001" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-maroon-dark font-semibold text-sm px-5 py-3 rounded-full transition-all">
+              <i data-lucide="navigation" class="w-4 h-4"></i>
+              <span>Open in Google Maps</span>
+            </a>
+            <a href="tel:+919974446495" class="inline-flex items-center gap-2 bg-ivory/10 hover:bg-ivory/20 text-ivory border border-ivory/25 font-medium text-sm px-5 py-3 rounded-full transition-all">
+              <i data-lucide="phone" class="w-4 h-4 text-gold-light"></i>
+              <span>Call Store</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#29060B] text-ivory/75 py-12 border-t border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <div class="flex items-center justify-center md:justify-start gap-2">
+          <span class="font-serif text-2xl font-bold text-ivory">Dia Creation</span>
+          <span class="font-gujarati text-sm text-gold-light">• દિયા સાડી</span>
+        </div>
+        <p class="text-xs text-ivory/60 mt-1">The Wedding Mall • Sakar Complex, Panjrapol, Godhra, Gujarat 389001</p>
+      </div>
+
+      <div class="flex items-center gap-6 text-sm">
+        <a href="#collections" class="hover:text-gold-light transition-colors">Collections</a>
+        <a href="#consultation" class="hover:text-gold-light transition-colors">Bridal Trial</a>
+        <a href="https://www.instagram.com/dia_creation_godhra/" target="_blank" rel="noopener" class="hover:text-gold-light transition-colors">Instagram</a>
+        <a href="https://wa.me/919974446495" target="_blank" rel="noopener" class="hover:text-gold-light transition-colors">WhatsApp</a>
+      </div>
+
+      <p class="text-xs text-ivory/50">© <span id="year"></span> Dia Creation Godhra. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919974446495?text=Hello%20Dia%20Creation%20Godhra!%20I%20am%20browsing%20your%20website%20and%20have%20an%20inquiry." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold px-4 py-3.5 rounded-full shadow-xl transition-transform hover:scale-105">
+    <i data-lucide="message-circle" class="w-5 h-5 fill-white"></i>
+    <span class="hidden sm:inline text-sm">Chat with Store</span>
+  </a>
+
+  <!-- Product Quick-View Modal (with Gallery Thumbnails if added in Sanity) -->
+  <div id="productModal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-ivory rounded-3xl max-w-3xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-gold/30 relative">
+      <button id="closeModalBtn" aria-label="Close modal" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-ivory/90 hover:bg-maroon hover:text-ivory text-charcoal flex items-center justify-center shadow-md transition-colors">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="grid grid-cols-1 md:grid-cols-2">
+        <div class="bg-cream flex flex-col">
+          <div class="aspect-[4/5] w-full overflow-hidden">
+            <img id="modalImg" src="" alt="" class="w-full h-full object-cover" />
+          </div>
+          <!-- Extra Gallery Thumbnails -->
+          <div id="modalGallery" class="hidden p-3 flex gap-2 overflow-x-auto bg-cream border-t border-maroon/10"></div>
+        </div>
+
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2">
+              <span id="modalCategory" class="text-xs uppercase tracking-widest text-gold-dark font-bold"></span>
+              <span class="text-charcoal/30">•</span>
+              <span id="modalSku" class="text-xs font-mono text-charcoal/60"></span>
+            </div>
+            <h3 id="modalTitle" class="font-serif text-2xl sm:text-3xl font-bold text-maroon mt-2"></h3>
+            <p id="modalPrice" class="text-lg font-semibold text-charcoal mt-2"></p>
+
+            <div class="mt-5 pt-5 border-t border-maroon/10 space-y-3 text-sm">
+              <div>
+                <span class="font-semibold text-charcoal">Fabric & Craftsmanship:</span>
+                <p id="modalFabric" class="text-charcoal/75 mt-0.5"></p>
+              </div>
+              <div>
+                <span class="font-semibold text-charcoal">Description:</span>
+                <p id="modalDesc" class="text-charcoal/75 mt-0.5 leading-relaxed"></p>
+              </div>
+              <div class="bg-cream p-3 rounded-xl text-xs text-charcoal/80 flex items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-maroon shrink-0"></i>
+                <span>Custom blouse stitching & bridal alteration available at our Godhra showroom.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 flex flex-col gap-2.5">
+            <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 bg-maroon hover:bg-maroon-dark text-ivory font-semibold py-3.5 px-5 rounded-xl shadow-md transition-all text-sm">
+              <i data-lucide="message-circle" class="w-4 h-4 text-gold-light"></i>
+              <span>Ask Price & Availability on WhatsApp</span>
+            </a>
+            <a href="#consultation" onclick="closeModal()" class="w-full text-center text-xs font-semibold text-maroon hover:underline py-1.5">
+              Or book a showroom trial for this piece →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    const WHATSAPP_NUMBER = '919974446495';
+
+    // =========================================================================
+    // SANITY CMS CONFIGURATION
+    // Paste your actual Project ID from sanity.io/manage (or studio/sanity.config.ts)
+    // =========================================================================
+    const SANITY_CONFIG = {
+      projectId: 'YOUR_SANITY_PROJECT_ID',
+      dataset: 'production',
+      apiVersion: '2024-05-01',
+      useCdn: true
+    };
+
+    // Fallback catalog (displayed automatically until Sanity Project ID is connected & populated)
+    const FALLBACK_OUTFITS = [
+      {
+        id: 'DC-BR-101',
+        title: 'Maharani Crimson Zardozi Lehenga',
+        category: 'Bridal Lehengas',
+        price: 'Price on Request',
+        badge: 'Bridal Bestseller',
+        fabric: 'Pure Raw Silk • Hand Zardozi, Resham & Sequins',
+        description: 'Signature bridal lehenga in deep crimson featuring intricate heritage motif panels, double velvet-bordered dupatta, and unstitched designer blouse.',
+        image: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=800&q=80',
+        gallery: []
+      },
+      {
+        id: 'DC-SR-204',
+        title: 'Royal Kanjeevaram & Banarasi Brocade Saree',
+        category: 'Designer Sarees',
+        price: '₹8,500 – ₹16,500',
+        badge: 'Heirloom Weave',
+        fabric: 'Pure Tissue Silk • Antique Gold Zari Weave',
+        description: 'Lustrous wedding-wear silk saree with rich pallu detailing, ideal for bridal trousseau, haldi-mehendi ceremonies, and festive gifting.',
+        image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80',
+        gallery: []
+      },
+      {
+        id: 'DC-GW-309',
+        title: 'Champagne Rose Embellished Reception Gown',
+        category: 'Engagement Gowns',
+        price: '₹12,000 – ₹22,000',
+        badge: 'New Arrival',
+        fabric: 'Imported Net & Satin • Cutdana & Pearl Handwork',
+        description: 'Floor-sweeping engagement and sangeet gown with structured bodice, flowing flare, and detachable trail dupatta.',
+        image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80',
+        gallery: []
+      },
+      {
+        id: 'DC-SK-412',
+        title: 'Festive Mustard Gota-Patti Anarkali Suit',
+        category: 'Salwar Suits & Kurtis',
+        price: '₹4,200 – ₹7,800',
+        badge: 'Bestseller',
+        fabric: 'Georgette & Chinon • Rajasthani Gota-Patti & Mirror Work',
+        description: 'Vibrant haldi and festive wear Anarkali set paired with matching churidar and scalloped organza dupatta.',
+        image: 'https://images.unsplash.com/photo-1609357605129-26f69add5d6e?auto=format&fit=crop&w=800&q=80',
+        gallery: []
+      },
+      {
+        id: 'DC-SR-218',
+        title: 'Traditional Gujarati Bandhani & Patola Saree',
+        category: 'Designer Sarees',
+        price: '₹6,500 – ₹14,000',
+        badge: 'Heirloom Weave',
+        fabric: 'Pure Gajji Silk • Hand-Tied Bandhej & Zari Border',
+        description: 'Authentic Gujarati bridal and auspicious occasion saree crafted with fine tie-dye artistry and rich traditional border.',
+        image: 'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=800&q=80',
+        gallery: []
+      },
+      {
+        id: 'DC-DM-505',
+        title: 'Pure Chanderi & Organza Unstitched Suit Set',
+        category: 'Dress Materials',
+        price: '₹2,400 – ₹5,500',
+        badge: 'New Arrival',
+        fabric: 'Pure Chanderi Silk • Thread Embroidery & Digital Dupatta',
+        description: 'Customizable 3-piece dress material with generous fabric cut for custom tailoring in straight-cut, palazzo, or sharara styles.',
+        image: 'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=800&q=80',
+        gallery: []
+      }
+    ];
+
+    let outfits = [...FALLBACK_OUTFITS];
+    let currentCategory = 'All';
+
+    const catalogGrid = document.getElementById('catalogGrid');
+    const catalogLoader = document.getElementById('catalogLoader');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+
+    // Fetch live outfits from Sanity CDN
+    async function loadOutfitsFromSanity() {
+      if (!SANITY_CONFIG.projectId || SANITY_CONFIG.projectId === 'YOUR_SANITY_PROJECT_ID') {
+        renderCatalog(currentCategory);
+        return;
+      }
+
+      catalogLoader.classList.remove('hidden');
+      catalogGrid.classList.add('hidden');
+
+      const query = encodeURIComponent(`
+        *[_type == "outfit" && badge != "Sold Out"] | order(featured desc, _createdAt desc) {
+          "id": coalesce(sku, _id),
+          title,
+          category,
+          "price": coalesce(price, "Price on Request"),
+          badge,
+          "fabric": coalesce(fabric, "Premium Ethnic Craftsmanship"),
+          "description": coalesce(description, "Available at Dia Creation — The Wedding Mall, Godhra."),
+          "image": image.asset->url + "?w=800&auto=format&q=80",
+          "gallery": gallery[].asset->url
+        }
+      `);
+
+      const url = `https://${SANITY_CONFIG.projectId}.apicdn.sanity.io/v${SANITY_CONFIG.apiVersion}/data/query/${SANITY_CONFIG.dataset}?query=${query}`;
+
+      try {
+        const res = await fetch(url);
+        const data = await res.json();
+        if (data.result && data.result.length > 0) {
+          outfits = data.result.map(item => ({
+            ...item,
+            gallery: Array.isArray(item.gallery)
+              ? item.gallery.filter(Boolean).map(u => `${u}?w=800&auto=format&q=80`)
+              : []
+          }));
+        }
+      } catch (err) {
+        console.warn('Sanity fetch failed, using fallback catalog:', err);
+      } finally {
+        catalogLoader.classList.add('hidden');
+        catalogGrid.classList.remove('hidden');
+        renderCatalog(currentCategory);
+      }
+    }
+
+    function renderCatalog(category = 'All') {
+      currentCategory = category;
+      const filtered = category === 'All'
+        ? outfits
+        : outfits.filter(item => item.category === category);
+
+      if (filtered.length === 0) {
+        catalogGrid.innerHTML = `
+          <div class="col-span-full text-center py-12 bg-cream/60 rounded-2xl border border-maroon/10">
+            <p class="font-serif text-2xl text-maroon">New pieces arriving soon in ${category}</p>
+            <p class="text-sm text-charcoal/70 mt-1">Message us on WhatsApp for live showroom photos from this section.</p>
+          </div>
+        `;
+        return;
+      }
+
+      catalogGrid.innerHTML = filtered.map(item => {
+        const waText = encodeURIComponent(`Hello Dia Creation Godhra! I'm interested in "${item.title}" (Code: ${item.id}) from your ${item.category} collection. Please share price & availability.`);
+        return `
+          <article class="group bg-white rounded-2xl overflow-hidden border border-maroon/10 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-[4/5] overflow-hidden bg-cream card-zoom cursor-pointer" onclick="openModal('${item.id}')">
+                <img src="${item.image}" alt="${item.title}" loading="lazy" class="w-full h-full object-cover" />
+                ${item.badge ? `
+                  <span class="absolute top-3.5 left-3.5 bg-ivory/95 text-maroon text-[11px] font-semibold tracking-wide px-3.5 py-1 rounded-full shadow">
+                    ${item.badge}
+                  </span>
+                ` : ''}
+                <span class="absolute top-3.5 right-3.5 bg-charcoal/80 text-ivory text-[11px] font-mono px-2.5 py-1 rounded-full backdrop-blur-sm">
+                  ${item.id}
+                </span>
+                <button type="button" class="absolute bottom-3.5 right-3.5 bg-ivory/95 text-maroon text-xs font-semibold px-3.5 py-2 rounded-full shadow opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5">
+                  <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                  <span>Quick View</span>
+                </button>
+              </div>
+
+              <div class="p-5">
+                <span class="text-xs uppercase tracking-wider font-semibold text-gold-dark">${item.category}</span>
+                <h3 onclick="openModal('${item.id}')" class="font-serif text-2xl font-bold text-maroon mt-1 cursor-pointer hover:text-maroon-light transition-colors">
+                  ${item.title}
+                </h3>
+                <p class="text-xs text-charcoal/70 mt-1.5 line-clamp-1">${item.fabric}</p>
+              </div>
+            </div>
+
+            <div class="px-5 pb-5 pt-2 flex items-center justify-between gap-3 border-t border-maroon/5">
+              <span class="text-sm font-bold text-charcoal">${item.price}</span>
+              <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${waText}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 bg-maroon hover:bg-maroon-dark text-ivory text-xs font-semibold px-4 py-2.5 rounded-full transition-colors">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5 text-gold-light"></i>
+                <span>Inquire</span>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // Category filter click handlers
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-maroon', 'text-ivory', 'shadow-sm');
+          b.classList.add('bg-cream', 'text-charcoal');
+        });
+        btn.classList.remove('bg-cream', 'text-charcoal');
+        btn.classList.add('bg-maroon', 'text-ivory', 'shadow-sm');
+        renderCatalog(btn.dataset.category);
+      });
+    });
+
+    // Quick-View Modal Logic
+    const modal = document.getElementById('productModal');
+    function openModal(id) {
+      const item = outfits.find(o => o.id === id);
+      if (!item) return;
+
+      const modalImg = document.getElementById('modalImg');
+      modalImg.src = item.image;
+      modalImg.alt = item.title;
+
+      // Render thumbnail switcher if extra gallery images exist in Sanity
+      const galleryEl = document.getElementById('modalGallery');
+      const allPhotos = [item.image, ...(item.gallery || [])];
+      if (allPhotos.length > 1) {
+        galleryEl.classList.remove('hidden');
+        galleryEl.innerHTML = allPhotos.map((src, idx) => `
+          <button type="button" onclick="document.getElementById('modalImg').src='${src}'" class="w-14 h-16 rounded-lg overflow-hidden border-2 ${idx === 0 ? 'border-maroon' : 'border-transparent'} hover:border-maroon shrink-0 focus:outline-none">
+            <img src="${src}" alt="View ${idx + 1}" class="w-full h-full object-cover" />
+          </button>
+        `).join('');
+      } else {
+        galleryEl.classList.add('hidden');
+        galleryEl.innerHTML = '';
+      }
+
+      document.getElementById('modalCategory').textContent = item.category;
+      document.getElementById('modalSku').textContent = item.id;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalPrice').textContent = item.price;
+      document.getElementById('modalFabric').textContent = item.fabric;
+      document.getElementById('modalDesc').textContent = item.description;
+
+      const waText = encodeURIComponent(`Hello Dia Creation Godhra! I'm interested in "${item.title}" (Code: ${item.id}) from your ${item.category} collection. Is it currently available at the showroom?`);
+      document.getElementById('modalWhatsappBtn').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`;
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+
+    // Bridal Consultation Form -> WhatsApp
+    document.getElementById('consultationForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const interest = document.getElementById('custInterest').value;
+      const date = document.getElementById('custDate').value;
+      const notes = document.getElementById('custNotes').value.trim();
+
+      let message = `Hello Dia Creation — The Wedding Mall, Godhra!\n\nI would like to book a Bridal / Showroom Consultation:\n• *Name:* ${name}\n• *Looking For:* ${interest}`;
+      if (date) message += `\n• *Preferred Date:* ${date}`;
+      if (notes) message += `\n• *Notes:* ${notes}`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank', 'noopener');
+    });
+
+    // Mobile Menu Toggle
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // Initialize
+    document.getElementById('year').textContent = new Date().getFullYear();
+    loadOutfitsFromSanity();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
