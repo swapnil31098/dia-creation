@@ -86,7 +86,7 @@ dia-creation/
 3. **Hero Section:**
    - Full-width royal plum editorial banner with Unsplash bridal imagery and gradient overlay.
    - Primary CTAs: `Explore Collections` (`#collections`) and `Inquire on WhatsApp`.
-   - Social proof metrics: `4.3 ★` (85+ Google Reviews), `21.9K+` Instagram Community, `100%` Curated Bridal Wear.
+   - Social proof metrics: `4.3 ★` (85+ Google Reviews), `22.8K+` Instagram Community, `100%` Curated Bridal Wear.
 4. **Interactive Collection Catalog (`#collections`):**
    - Live category filter pills (`All`, plus the 5 Sanity schema categories).
    - 3-card pulse loading skeleton (`#catalogLoader`) shown during Sanity fetch.
